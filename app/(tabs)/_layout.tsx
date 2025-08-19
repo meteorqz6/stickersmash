@@ -7,6 +7,11 @@ export default function TabLayout() {
       screenOptions={{
         tabBarInactiveTintColor: "#b7b7b7",
         tabBarActiveTintColor: "#000000",
+        headerStyle: {
+          backgroundColor: "#25292e",
+        },
+        headerShadowVisible: false,
+        headerTintColor: "#fff",
       }}
     >
       <Tabs.Screen
