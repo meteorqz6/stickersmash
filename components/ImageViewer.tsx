@@ -8,7 +8,7 @@ type Props = {
 
 export default function ImageViewer({ imgSource, selectedImage }: Props) {
   const imageSource = selectedImage ? { uri: selectedImage } : imgSource;
-  console.log(imageSource);
+  // console.log(imageSource);
 
   return <Image source={imageSource} style={styles.image} />;
 }
